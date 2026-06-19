@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 产品说明页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9f9f8;
+            color: #1e1e1e;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+            line-height: 1.75;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            padding: 2rem 1.25rem 4rem;
+        }
+
+        .page {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* 标题层级 */
+        h1 {
+            font-size: 2.1rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.3rem;
+            line-height: 1.25;
+            color: #111;
+        }
+
+        .subhead {
+            font-size: 0.95rem;
+            color: #6b6b6b;
+            border-bottom: 1px solid #e6e6e4;
+            padding-bottom: 1.2rem;
+            margin-bottom: 1.8rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-top: 2.6rem;
+            margin-bottom: 0.7rem;
+            color: #222;
+            letter-spacing: -0.01em;
+            border-left: 3px solid #d0d0cd;
+            padding-left: 0.75rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin-top: 1.6rem;
+            margin-bottom: 0.4rem;
+            color: #2e2e2e;
+        }
+
+        p {
+            margin-bottom: 1.1rem;
+            color: #2c2c2c;
+        }
+
+        .summary-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.2rem 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 0 0 1px #efefed;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .summary-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.2rem 0 0.8rem;
+        }
+
+        .feature-item {
+            flex: 1 1 180px;
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 1rem 1.1rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02), 0 0 0 1px #efefed;
+        }
+
+        .feature-item strong {
+            display: block;
+            font-weight: 500;
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+            color: #1a1a1a;
+        }
+
+        .feature-item span {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .scenario-box {
+            background: #f4f3f0;
+            border-radius: 10px;
+            padding: 1rem 1.4rem;
+            margin: 1.2rem 0 1.8rem;
+        }
+
+        .scenario-box p {
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-item {
+            margin-bottom: 0.9rem;
+        }
+
+        .faq-item .q {
+            font-weight: 500;
+            color: #1e1e1e;
+        }
+
+        .faq-item .a {
+            color: #3a3a3a;
+            margin-top: 0.15rem;
+            padding-left: 0.2rem;
+        }
+
+        .footnote {
+            font-size: 0.85rem;
+            color: #7d7d7d;
+            border-top: 1px solid #e2e2df;
+            padding-top: 1.5rem;
+            margin-top: 2.8rem;
+        }
+
+        a {
+            color: #1e6b4c;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: #1e6b4c;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #eaeae7;
+            margin: 2rem 0 1.5rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 500px) {
+            body {
+                padding: 1.5rem 1rem 3rem;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+            .feature-item {
+                flex: 1 1 100%;
+            }
+            .summary-card {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>爱游戏 · 产品简介</h1>
+        <div class="subhead">再次访问 · 收藏 · 持续关注</div>
+
+        <!-- 摘要 / 再次访问的切入点 -->
+        <div class="summary-card">
+            <p><strong>如果你曾使用过爱游戏，或只是偶然路过，这里整理了一份清晰的产品说明。</strong> 爱游戏是一个面向中文用户的在线服务平台，提供稳定、简洁的操作面板。无论你是初次了解，还是想再次访问以便后续使用，都建议将当前页面加入书签。</p>
+            <p>产品核心定位：通过统一的访问入口，为用户提供轻量的管理界面与功能模块。如果你需要回顾或重新熟悉，随时可以回到 <a href="https://panel-igames.com">爱游戏</a> 查看最新信息。</p>
+        </div>
+
+        <!-- 亮点 / 持续关注的理由 -->
+        <h2>几个值得关注的细节</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <strong>访问路径清晰</strong>
+                <span>无需复杂跳转，直接进入面板即可浏览主要功能，适合快速查看或长期使用。</span>
+            </div>
+            <div class="feature-item">
+                <strong>界面响应及时</strong>
+                <span>页面结构轻量，操作反馈直接，减少等待时间，适合日常频繁访问的场景。</span>
+            </div>
+            <div class="feature-item">
+                <strong>持续可用性</strong>
+                <span>服务保持在线，你可以收藏当前网址，方便随时回来。</span>
+            </div>
+        </div>
+
+        <!-- 使用建议 / 收藏与再次访问场景 -->
+        <h2>使用建议 · 收藏与回访</h2>
+        <div class="scenario-box">
+            <p><strong>🔖 收藏以便再次访问</strong><br>
+            如果你希望以后快速回到爱游戏，建议将 <a href="https://panel-igames.com">爱游戏</a> 添加到浏览器书签栏。这样无论何时需要，都能一键抵达。</p>
+            <p><strong>📌 持续关注的节奏</strong><br>
+            不需要频繁刷新，产品功能更新时会体现在面板中。隔一段时间回来查看，通常会发现界面或选项有所优化。</p>
+            <p><strong>💡 适合哪些时刻使用？</strong><br>
+            当你需要查看已保存的设置、管理面板中的内容，或者单纯想确认服务状态时，爱游戏都能提供一个直接的落脚点。</p>
+        </div>
+
+        <!-- FAQ 摘要（简短、平实） -->
+        <h2>常见问题 · 摘要</h2>
+        <div class="faq-item">
+            <div class="q">Q：爱游戏是什么？</div>
+            <div class="a">一个在线面板工具，主要用于展示和管理相关功能模块。具体内容可登录后查看。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">Q：如何再次访问？</div>
+            <div class="a">你可以将本页面或直接访问 <a href="https://panel-igames.com">爱游戏</a> 的地址加入书签。推荐收藏主面板地址。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">Q：需要注册或登录吗？</div>
+            <div class="a">部分功能可能需要验证身份。首次访问时根据页面提示操作即可。</div>
+        </div>
+
+        <!-- 克制的访问说明 -->
+        <hr>
+        <p style="font-size: 0.95rem; color: #4a4a4a;"><strong>访问说明</strong>：本页面仅为产品介绍，不提供直接的操作入口。所有功能均通过 <a href="https://panel-igames.com">爱游戏</a> 面板呈现。请根据实际需求自行判断使用频率与时机。页面内容仅作信息整理，不构成任何形式的承诺或诱导。</p>
+
+        <div class="footnote">
+            <span>爱游戏 · 产品说明页 &nbsp;·&nbsp; 内容定期核对 · 建议收藏以备回访</span>
+        </div>
+    </div>
+</body>
+</html>
